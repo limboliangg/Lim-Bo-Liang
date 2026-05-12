@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///C:/Users/limbo/Downloads/boliang-profile-noninline.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<head>
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lim Bo Liang – Student Athlete Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Lim Bo Liang – Student Athlete Profile_files/css2" rel="stylesheet">
+  <style>
+.tep-experience-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.tep-experience-card {
+  padding: 1.3rem;          /* small bump from 1.25rem */
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.tep-extra-photos {
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;      /* was 1.25rem or more */
+  display: grid;
+  gap: 0.6rem;              /* slightly smaller gap between the two photos */
+  grid-template-columns: 1fr;
+}
+
+.tep-takeaways {
+  margin-top: 0;            /* keep this at 0 so they sit closer */
+  display: grid;
+  gap: 0.85rem;             /* slightly tighter gap between takeaway cards */
+}
+    :root {
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.45rem);
+      --text-xl: clamp(1.6rem, 1.3rem + 1.3vw, 2.3rem);
+      --text-2xl: clamp(2.4rem, 1.6rem + 3vw, 4.5rem);
+      --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem; --space-16: 4rem;
+      --bg: #f2ece2;     
+      --surface: rgba(255,255,255,.88);
+      --surface-soft: rgba(255,255,255,.7);
+      --ink: #19130e;
+      --muted: #65594c;
+      --line: rgba(25,19,14,.12);
+      --gold: #b98328;
+      --gold-deep: #7c561f;
+      --green: #2f7c55;
+      --track: #101010;
+      --shadow: 0 16px 40px rgba(42,28,15,.12);
+      --radius: 1.6rem; --radius-lg: 2rem;
+      --font-body: 'Barlow', sans-serif;
+      --font-display: 'Rajdhani', sans-serif;
+      --content: 1180px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      color: var(--ink);
+      line-height: 1.6;
+      background:
+        linear-gradient(135deg, rgba(47,124,85,.09), transparent 18%),
+        linear-gradient(180deg, #e9dfcf 0%, #f7f2eb 40%, #ece3d5 100%);
+    }
+    img { max-width: 100%; display: block; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(calc(100% - 1.25rem), var(--content)); margin: 0 auto; }
+
+    header { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(14px); background: rgba(241,236,226,.86); border-bottom: 1px solid rgba(25,19,14,.08); }
+    .nav { min-height: 74px; display: flex; justify-content: space-between; align-items: center; gap: var(--space-4); }
+    .brand { display: inline-flex; align-items: center; gap: .8rem; font-family: var(--font-display); letter-spacing: .06em; text-transform: uppercase; font-size: 1.1rem; }
+    .brand-mark { width: 44px; height: 44px; border-radius: 50%; background: var(--track); position: relative; overflow: hidden; }
+    .brand-mark::before { content: ''; position: absolute; inset: 8px; border-radius: 50%; border: 2px dashed rgba(255,255,255,.25); }
+    .brand-mark::after { content: ''; position: absolute; inset: 15px; border-radius: 50%; background: var(--gold); }
+    nav a { font-size: var(--text-sm); color: var(--muted); margin-left: 1rem; }
+    nav a:hover, nav a:focus-visible { color: var(--gold-deep); }
+
+    .hero { padding: clamp(2.8rem, 7vw, 5.5rem) 0 var(--space-16); }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--space-6); align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: .45rem; padding: .4rem .85rem; border-radius: 999px; background: var(--track); color: #fff; font-size: var(--text-sm); font-weight: 700; margin-bottom: var(--space-4); }
+    h1, h2, h3 { font-family: var(--font-display); text-transform: uppercase; letter-spacing: .04em; line-height: .92; }
+    h1 { font-size: var(--text-2xl); max-width: 11ch; margin-bottom: var(--space-4); }
+    .hero p { max-width: 60ch; color: var(--muted); margin-bottom: var(--space-5); }
+    .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: var(--space-6); }
+    .btn { min-height: 46px; padding: .85rem 1.2rem; border-radius: 999px; border: 1px solid transparent; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+    .btn-primary { background: var(--gold-deep); color: #fff; }
+    .btn-secondary { background: rgba(255,255,255,.65); border-color: rgba(25,19,14,.12); }
+
+    .hero-card { background: var(--surface); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: var(--space-5); border: 1px solid var(--line); }
+    .hero-photo { border-radius: 1.4rem; overflow: hidden; margin-bottom: var(--space-4); }
+    .hero-meta { display: grid; gap: .5rem; }
+    .hero-meta strong { font-size: var(--text-lg); }
+    .hero-meta span { font-size: var(--text-sm); color: var(--muted); }
+
+    section { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+    .section-head { display: grid; gap: .7rem; margin-bottom: var(--space-6); }
+    .section-head h2 { font-size: clamp(2rem, 4.5vw, 3.2rem); }
+    .section-head p { max-width: 60ch; color: var(--muted); }
+    .panel { background: var(--surface); border-radius: var(--radius); padding: clamp(1.2rem, 3vw, 1.9rem); border: 1px solid var(--line); box-shadow: 0 10px 26px rgba(35,22,10,.08); }
+
+    .about-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: var(--space-6); }
+    .about-photo { border-radius: 1.4rem; overflow: hidden; margin-bottom: var(--space-4); }
+    .athlete-pill { display: inline-flex; margin-top: var(--space-4); padding: .4rem .85rem; border-radius: 999px; background: rgba(47,124,85,.12); color: var(--green); font-weight: 700; font-size: var(--text-sm); }
+    .trait-list { display: grid; gap: 1rem; margin-top: var(--space-5); }
+    .trait { border-top: 1px solid rgba(25,19,14,.1); padding-top: 1rem; }
+
+    .values-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: var(--space-5); }
+    .value-card h3 { font-size: 1.3rem; margin-bottom: .5rem; }
+    .value-card p { color: var(--muted); }
+
+    .goals-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--space-6); }
+    .goal-list { display: grid; gap: var(--space-4); }
+    .goal-card strong { display: block; margin-bottom: .3rem; }
+    .goal-card p { color: var(--muted); }
+
+    .tep-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: var(--space-6); }
+    .tep-timeline { display: grid; gap: var(--space-4); }
+    .tep-step { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; }
+    .tep-step span { width: 40px; height: 40px; border-radius: 50%; background: var(--track); color: var(--gold); display: grid; place-items: center; font-family: var(--font-display); }
+
+    .bad-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: var(--space-6); }
+    .sport-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); margin-top: var(--space-4); }
+    .sport-gallery img { border-radius: 1.25rem; object-fit: cover; aspect-ratio: 4/5; }
+    .sport-points { display: grid; gap: var(--space-4); }
+
+    .contact { display: grid; gap: .75rem; }
+    .contact-item strong { display: block; }
+    .contact-item a { color: var(--gold-deep); }
+
+    footer { padding-bottom: var(--space-12); }
+    .footer-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); align-items: center; padding: 1.1rem 1.2rem; border-radius: 1.4rem; background: var(--surface-soft); border: 1px solid var(--line); }
+    .footer-bar p { color: var(--muted); }
+
+    @media (max-width: 980px) {
+      .hero-grid, .about-grid, .goals-grid, .tep-grid, .bad-grid { grid-template-columns: 1fr; }
+      .values-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .nav { flex-direction: column; align-items: flex-start; padding: .9rem 0; }
+      .actions { flex-direction: column; }
+      .btn { width: 100%; }
+      .sport-gallery { grid-template-columns: 1fr; }
+    }
+  
+.tep-takeaways .tep-step {
+  background: #fff4dd;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+}
+.tep-experience-text {
+  margin-top: 0.75rem;  /* space between photo and text */
+}
+
+.tep-experience-card {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span aria-hidden="true">🏸</span>
+        <span>Lim Bo Liang</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#values">Mindset</a>
+        <a href="#goals">Goals</a>
+        <a href="#tep">TEP Experience</a>
+        <a href="#badminton">Badminton</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Student • Athlete • Badminton • Growth mindset</span>
+          <h1>Discipline turns potential into performance.</h1>
+         <p>Business management student and competitive badminton player (SBA #9 Men's Singles). Balancing academics and sport has built my discipline and growth mindset.
+	</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#about">Get to know me</a>
+            <a class="btn btn-secondary" href="#badminton">See my sports side</a>
+          </div>
+          <div class="panel" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;">
+            <div><strong>Resilient</strong><p style="color:var(--muted);font-size:var(--text-sm);">Years of balancing competitive badminton with school taught me how to stay consistent even when motivation fades or pressure increases.</p></div>
+            <div><strong>Adaptable</strong><p style="color:var(--muted);font-size:var(--text-sm);">Whether competing in tournaments or speaking with industry professionals, I learn quickly and adapt to unfamiliar situations confidently.</p></div>
+            <div><strong>Humble</strong><p style="color:var(--muted);font-size:var(--text-sm);">Sport constantly reminds me that there is always room to improve, which keeps me grounded and willing to learn from others.</p></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Profile photo">
+          <div class="hero-photo">
+            <img src="nyp-portrait.PNG" alt="Portrait photo in NYP shirt used as the main hero image">
+          </div>
+          <div class="hero-meta">
+            <strong>Business management student &amp; competitive badminton player</strong>
+            <span>Student-athlete focused on growth, consistency, and performing under pressure.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="panel">
+      <div class="section-head">
+        <h2>About Me</h2>
+        <p>I am a business management student specialising in e-commerce and international business, but a lot of who I am has been shaped by badminton, school projects, and experiences beyond the classroom.</p>
+      </div>
+
+      <p>I have represented Nanyang Polytechnic in POLITE and IVP competitions, and competing in SBA-sanctioned tournaments has taught me discipline, patience, and how to keep improving even when progress feels slow.</p>
+
+      <p>Outside of sport, experiences from TEP, have helped me become more confident, more adaptable, and more aware of the value of working with different people.</p>
+
+      <p>Overall, I see myself as someone who is still learning, but who values growth through experience, reflection, and consistency.</p>
+    </div>
+
+    <div class="panel">
+      <div class="about-photo">
+        <img src="dogs.JPEG" alt="Casual photo with dogs showing a more personal side">
+      </div>
+      <p style="color:var(--muted);">Outside of achievements, I value the people, routines, and quiet moments that keep me grounded.</p>
+    </div>
+  </div>
+</section>
+
+    <!-- VALUES -->
+<section id="values">
+  <div class="container">
+    <div class="section-head">
+      <h2>Mindset</h2>
+      <p>These beliefs shape the way I approach school, sport, relationships, and long-term growth.</p>
+    </div>
+
+    <div class="values-grid">
+      <article class="panel value-card">
+        <h3>Growth through setbacks</h3>
+        <p>I believe setbacks are part of growth, not proof of failure.</p>
+      </article>
+
+      <article class="panel value-card">
+        <h3>Open to change</h3>
+        <p>I value staying open to change because every new experience offers something to learn.</p>
+      </article>
+
+      <article class="panel value-card">
+        <h3>Grounded progress</h3>
+        <p>I believe success matters most when it helps me stay humble, reliable, and aware of the people around me.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <!-- GOALS -->
+<section id="goals">
+  <div class="container goals-grid">
+    <div>
+      <div class="section-head">
+        <h2>Goals</h2>
+        <p>These are the areas where I am currently focused on improving.</p>
+      </div>
+
+      <div class="goal-list">
+        <article class="panel goal-card">
+          <strong>Raise my badminton level</strong>
+          <p>Continue pushing my ranking higher through consistent training and smarter preparation.</p>
+        </article>
+
+        <article class="panel goal-card">
+          <strong>Build better daily habits</strong>
+          <p>Replace inconsistent habits with routines that support long-term growth in school and sport.</p>
+        </article>
+
+        <article class="panel goal-card">
+          <strong>Grow more confident</strong>
+          <p>Become more outgoing and assured when engaging with others, whether in sport or professional settings.</p>
+        </article>
+      </div>
+    </div>
+
+    <aside class="panel">
+      <span class="eyebrow">Mindset</span>
+      <h3 style="font-size:1.8rem;margin:.75rem 0 1rem;">Discipline turns potential into progress.</h3>
+      <p>Real progress comes from consistency, not just intention. Changing small habits is where the biggest improvements begin.</p>
+    </aside>
+  </div>
+</section>
+
+    <!-- TEP -->
+<section id="tep">
+  <div class="container tep-grid">
+
+    <!-- LEFT column: heading + FHA + CSR -->
+    <div>
+      <div class="section-head">
+        <h2>TEP Experience</h2>
+        <p>My TEP experience is meaningful because it simulates an intern work environment in school and gives me a clearer sense of how learning can be applied in practice.</p>
+      </div>
+
+      <div class="tep-experience-grid">
+        <!-- FHA card -->
+        <article class="panel tep-experience-card">
+          <div class="tep-photo-frame">
+            <img src="WhatsApp-Image-2026-05-04-at-5.00.32-PM.JPEG"
+                 alt="Industry exposure visit at SG Pavilion">
+          </div>
+          <div class="tep-experience-text">
+            <h3>Food &amp; Hospitality Asia (FHA) 2026</h3>
+            <p>
+              At <strong>Food &amp; Hospitality Asia (FHA) 2026</strong>, I worked with a teammate to conduct surveys with industry professionals and business leaders on behalf of the Singapore Food Manufacturers’ Association. Initially, approaching experienced professionals in such a formal environment felt intimidating. However, as conversations progressed, I learned how to communicate with confidence, adapt my approach depending on the individual, and ask more meaningful questions instead of simply following a script. Exceeding our survey quota ahead of schedule showed me the importance of initiative, communication, and being comfortable outside of my comfort zone.
+            </p>
+          </div>
+        </article>
+
+        <!-- CSR card -->
+        <article class="panel tep-experience-card">
+          <div class="tep-photo-frame">
+            <img src="WhatsApp-Image-2026-04-21-at-6.09.34-PM-1.JPEG"
+                 alt="Youth Corps volunteer team during TEP">
+          </div>
+          <div class="tep-experience-text">
+            <h3>CSR Volunteering with the Elderly</h3>
+            <p>
+              Through a <strong>CSR volunteering activity with the elderly</strong>, I spent time connecting one-to-one with an elderly participant through conversations, games, and shared activities. What seemed like a simple volunteering session became unexpectedly meaningful. Listening to their stories reminded me how important empathy, patience, and human connection are in everyday life. Beyond the activity itself, travelling and working together with my team strengthened our friendships and showed me how shared experiences often create the strongest memories. The experience left me reflecting on the kind of impact I hope to have on people around me in the future.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- RIGHT column: What I bring & gain -->
+    <div class="panel">
+      <h3 style="margin-bottom:.75rem;">What I bring &amp; gain</h3>
+      <p>
+        Through TEP, I bring a willingness to take on unfamiliar tasks and see them through, even when they feel intimidating at first. Working on reports, transcriptions and focus groups has trained me to be patient, detail‑oriented and consistent, especially when the work is repetitive but important.
+      </p>
+      <p>
+        I also bring reliability in a 9:00 AM to 5:30 PM work routine and small but meaningful habits like keeping a more regular sleep schedule and managing my energy across the week. These changes have made me more disciplined and responsible, both in TEP and in my daily life.
+      </p>
+      <p>
+        In return, I have gained exposure to real‑world projects and a clearer sense of the standards expected in a professional environment. I hope to continue growing through more chances to learn, serve and contribute.
+      </p>
+
+      <div class="tep-extra-photos">
+        <div class="tep-photo-frame">
+          <img src="teamsitting.PNG" alt="TEP team group photo">
+        </div>
+        <div class="tep-photo-frame">
+          <img src="teamstanding.PNG" alt="TEP team working in office">
+        </div>
+      </div>
+
+      <div class="tep-takeaways">
+        <article class="panel tep-step">
+          <span>01</span>
+          <div>
+            <h3>Learning to adapt</h3>
+            <p>TEP helped me learn how to communicate better while picking up simple industry skills in a more practical setting.</p>
+          </div>
+        </article>
+        <article class="panel tep-step">
+          <span>02</span>
+          <div>
+            <h3>Stepping out of school</h3>
+            <p>Engaging people outside of school pushed me to become more comfortable in unfamiliar interactions and formal environments.</p>
+          </div>
+        </article>
+        <article class="panel tep-step">
+          <span>03</span>
+          <div>
+            <h3>What it shows</h3>
+            <p>These experiences show that I am adaptable, willing to take the first step into new situations, and able to adjust when expectations change.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- BADMINTON -->
+<section id="badminton">
+  <div class="container bad-grid">
+    <div class="panel">
+      <div class="section-head">
+        <h2>Badminton</h2>
+        <p>Badminton has been one of the biggest influences in my life, shaping how I train, think, and respond to pressure.</p>
+      </div>
+
+      <p>What started as a sport became a major part of how I learned discipline, patience, and self-improvement. It taught me that progress is not always immediate, and that consistency often matters more than motivation.</p>
+
+      <p>I have represented Nanyang Polytechnic in POLITE and IVP competitions, competed in multiple SBA-sanctioned tournaments, and am currently ranked 9th in Singapore for Men’s Singles (SBA).</p>
+
+      <p>On court, I have learned to stay calm under pressure, trust my preparation, and keep working even on tiring days. The mindset I build through badminton carries into school, TEP, and everyday life.</p>
+
+      <div class="sport-gallery">
+        <img src="badminton-main.JPEG" alt="Badminton action photo on wooden court used as the main student-athlete image" style="width:240px;height:240px;object-fit:cover;border-radius:1.5rem;">
+        <img src="medal.PNG" alt="Secondary badminton action photo on indoor court showing movement and focus" style="width:240px;height:240px;object-fit:cover;border-radius:1.5rem;">
+      </div>
+    </div>
+
+    <aside class="sport-points">
+      <article class="panel">
+        <strong>Discipline</strong>
+        <p>Badminton taught me to stay consistent through training, even when improvement feels slow.</p>
+      </article>
+
+      <article class="panel">
+        <strong>Resilience</strong>
+        <p>It helped me recover from setbacks and keep performing under pressure.</p>
+      </article>
+
+      <article class="panel">
+        <strong>Confidence</strong>
+        <p>It gave me the belief to trust myself in competition and in other parts of life.</p>
+      </article>
+    </aside>
+  </div>
+</section>
+    
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Perspective</span>
+      <h2>What sport taught me</h2>
+    </div>
+
+    <article class="panel">
+      <p>I used to think discipline meant pushing harder every day. Over time, I realised that real discipline is about staying consistent even when motivation disappears. Competitive badminton taught me that growth is rarely immediate or obvious; many of the biggest improvements happen quietly through repetition, patience, and learning how to respond after setbacks.</p>
+
+      <p>Balancing academics, projects, and high-level competition also changed the way I approach pressure. Instead of avoiding difficult situations, I now see them as opportunities to improve composure, adaptability, and confidence.</p>
+    </article>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Current Focus</span>
+      <h2>What I’m working on now</h2>
+    </div>
+
+    <div class="grid two">
+      <article class="panel">
+        <h3>Developing consistency under pressure</h3>
+        <p>Through badminton and academics, I am currently focused on improving consistency — not just performing well when things feel easy, but staying disciplined and focused during stressful periods.</p>
+      </article>
+
+      <article class="panel">
+        <h3>Learning beyond the classroom</h3>
+        <p>Experiences such as FHA 2026 and collaborative projects have made me more interested in understanding people, communication, and how businesses create meaningful connections with customers.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+<ul style="line-height: 2;">
+  <li><strong>Started competitive badminton</strong> Learned discipline, consistency, and resilience through training and tournaments.</li>
+  <li><strong>Represented Nanyang Polytechnic</strong> Competed in POLITE and IVP competitions while balancing academics.</li>
+  <li><strong>Competed in SBA-sanctioned tournaments</strong> Developed mental composure and adaptability under pressure.</li>
+  <li><strong>FHA 2026 survey project</strong> Learned how to communicate confidently with professionals in formal environments.</li>
+  <li><strong>CSR volunteering experience</strong> Gained deeper appreciation for empathy, human connection, and shared experiences.</li>
+</ul>
+
+<!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="panel">
+          <div class="section-head">
+            <h2>Contact</h2>
+           <p>Feel free to reach out about opportunities, collaborations, or badminton/business topics.</p>
+          </div>
+          <div class="contact">
+            <div class="contact-item"><strong>Email</strong><p><a href="mailto:limboliangg@gmail.com">limboliangg@gmail.com</a></p></div>
+            <div class="contact-item"><strong>Mobile</strong><p><a href="tel:+6596398308">96398308</a></p></div>
+            <div class="contact-item"><strong>LinkedIn</strong><p><a href="https://www.linkedin.com/in/limboliang" target="_blank" rel="noopener noreferrer">linkedin.com/in/limboliang</a></p></div>
+            <div class="contact-item"><strong>Instagram</strong><p><a href="https://www.instagram.com/lim._.bl/?__pwa=1" target="_blank" rel="noopener noreferrer">@lim._.bl</a></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-bar">
+      <div>
+        <strong>Student-athlete profile</strong>
+        <p>Student-athlete portfolio showcasing mindset, experiences, and growth.</p>
+      </div>
+      <a class="btn btn-secondary" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+
+</body></html>
